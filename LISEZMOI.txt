@@ -1,0 +1,11 @@
+KABA ROUTINE V5 : mise en ligne en HTTPS (GitHub Pages)
+1. Créer un compte sur github.com, puis un dépôt public nommé kaba-routine.
+2. "Add file" > "Upload files" : envoyer tous les fichiers de ce dossier, puis "Commit changes".
+3. Settings > Pages > "Deploy from a branch" : branche main, dossier / (root), puis Save.
+4. L'adresse affichée (https://VOTRE-NOM.github.io/kaba-routine/) est celle à installer.
+Mise à jour : renvoyer les nouveaux fichiers dans le même dépôt. L'adresse ne change pas, les données restent.
+Ne jamais renommer le dépôt. Le code est public ; vos données restent sur votre appareil.
+
+Transfert des données : exporter depuis l'ancien lien (Plus > Exporter mes données),
+installer la nouvelle adresse, puis importer DANS l'application installée
+(sur iPhone et iPad, elle a son propre stockage, distinct de Safari).
